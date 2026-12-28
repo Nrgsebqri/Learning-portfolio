@@ -148,6 +148,6 @@ were built in 2026 with AI assistance to re-learn the material; my
 notes in each folder track what I have re-mastered so far.
 
 ## Related portfolio
-- [Nebula Explorer](https://github.com/Nrgsebqri/nebula-explorer) — interactive 3D astronomy in Python/Kivy + web
+- [Sales Analytics Pipeline](https://github.com/Nrgsebqri/sales-analytics-pipeline) — ETL, star schema, SQL, Power BI, Airflow
 - Exoplanet analysis — 6,488 NASA exoplanets with pandas
 - LinkedIn: https://www.linkedin.com/in/nargessadatebagheri
