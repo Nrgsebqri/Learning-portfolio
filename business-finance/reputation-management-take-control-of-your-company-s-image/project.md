@@ -1,21 +1,30 @@
-# Online reputation audit checklist
+# What I Learned: Reputation Management: Take Control of Your Company's Image
 
-Review deliverable for **Reputation Management: Take Control of Your Company's Image** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-reviews, monitoring, response strategy
+## What the course taught me
 
-## Exercise
-Audit one real business: rating, review themes, response templates for 1-star and 5-star reviews.
+In this course I learned that a company's online reputation is built in public, one review at a time. I learned to monitor mentions, read reviews for recurring themes instead of reacting to single comments, and respond to criticism calmly and specifically.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: reviews, monitoring, response strategy.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+It changed how I think about my own professional presence: consistency and honest responses build more trust than polished claims.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

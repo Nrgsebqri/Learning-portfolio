@@ -1,21 +1,30 @@
-# Transcription workflow design
+# What I Learned: Create Audio Transcripts with Amazon Transcribe
 
-Review deliverable for **Create Audio Transcripts with Amazon Transcribe** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-AWS S3, Amazon Transcribe, JSON output
+## What the course taught me
 
-## Exercise
-Transcribe two minutes of audio manually with timestamps and speaker labels.
+In this course I learned building audio transcription workflows with Amazon Transcribe: uploading audio to S3, running speech-to-text jobs, and working with timestamped JSON output and speaker labels.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: AWS S3, Amazon Transcribe, JSON output.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+It was my first taste of cloud AI services: powerful models behind simple APIs.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

@@ -1,21 +1,30 @@
-# BIM modeling concepts review
+# What I Learned: Autodesk Certified Professional: Revit for Architectural Design Exam Prep
 
-Review deliverable for **Autodesk Certified Professional: Revit for Architectural Design Exam Prep** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-families, views, sheets, schedules (exam-prep course)
+## What the course taught me
 
-## Exercise
-List model elements, views, sheets and schedules for a small apartment; explain parametric changes.
+In this course I learned building information modeling in Revit: a model is a database, not a picture. Walls, doors and rooms carry data, and schedules, sheets and views update automatically when the model changes. This was exam-preparation training for the Autodesk Certified Professional credential.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: families, views, sheets, schedules (exam-prep course).
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+The idea that one source of truth generates every view is exactly how good software and data systems should work too.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

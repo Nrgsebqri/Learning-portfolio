@@ -1,21 +1,30 @@
-# How the internet and cloud work
+# What I Learned: Internet & Cloud Computing Foundations
 
-Review deliverable for **Internet & Cloud Computing Foundations** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-DNS, HTTP, IaaS/PaaS/SaaS, virtualization
+## What the course taught me
 
-## Exercise
-Diagram a web request from DNS to response; compare IaaS, PaaS, SaaS with examples.
+In this course I learned how the internet and cloud computing work: DNS, HTTP, virtualization, and the IaaS, PaaS and SaaS models — renting machines, platforms, or finished software.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: DNS, HTTP, IaaS/PaaS/SaaS, virtualization.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+Understanding the stack underneath makes every deployment decision clearer.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

@@ -1,21 +1,30 @@
-# Food and health principles review
+# What I Learned: Stanford Introduction to Food and Health
 
-Review deliverable for **Stanford Introduction to Food and Health** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-nutrition basics, food environment, habits
+## What the course taught me
 
-## Exercise
-Plan three days of balanced plates and a shopping list.
+In this course I learned Stanford's introduction to food and health: how food environments shape choices, what a balanced plate looks like, and why cooking at home changes nutrition more than any single superfood.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: nutrition basics, food environment, habits.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+Small, repeatable food habits beat dramatic diets — the same pattern as training and studying.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

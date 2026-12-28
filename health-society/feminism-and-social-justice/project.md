@@ -1,21 +1,30 @@
-# Key concepts essay outline
+# What I Learned: Feminism and Social Justice
 
-Review deliverable for **Feminism and Social Justice** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-intersectionality, social movements, justice frameworks
+## What the course taught me
 
-## Exercise
-Write a 500-word essay outline using intersectionality and representation.
+In this course I learned feminism and social justice frameworks: intersectionality, equity versus equality, representation, and how unpaid care work sustains society while staying invisible in economics.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: intersectionality, social movements, justice frameworks.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+It gave me language for fairness questions I had felt but could not name.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

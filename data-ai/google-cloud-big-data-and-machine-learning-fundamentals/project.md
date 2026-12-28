@@ -1,21 +1,30 @@
-# Big data & ML on cloud concepts
+# What I Learned: Google Cloud Big Data and Machine Learning Fundamentals
 
-Review deliverable for **Google Cloud Big Data and Machine Learning Fundamentals** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-BigQuery, Dataflow, Vertex AI concepts, ML pipeline
+## What the course taught me
 
-## Exercise
-Compare BigQuery, Dataflow and Vertex AI; sketch a batch vs online ML pipeline.
+In this course I learned big data and machine learning on Google Cloud: BigQuery as a warehouse, Dataflow for streaming pipelines, and Vertex AI for training and serving models at scale.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: BigQuery, Dataflow, Vertex AI concepts, ML pipeline.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+Scale changes design: batch versus online prediction is a cost and latency decision, not just a model choice.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

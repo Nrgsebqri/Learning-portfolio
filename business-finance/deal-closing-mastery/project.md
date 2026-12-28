@@ -1,21 +1,30 @@
-# Sales closing playbook
+# What I Learned: Deal Closing Mastery
 
-Review deliverable for **Deal Closing Mastery** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-discovery, objections, negotiation, closing
+## What the course taught me
 
-## Exercise
-Write a one-page closing playbook: discovery questions, three objection responses, and a follow-up cadence.
+In this course I learned how deals actually close: not by pressure, but by understanding the buyer's problem better than they do. I learned structured discovery, how to surface budget and decision process early, and how to handle objections by reframing them as information rather than rejection.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: discovery, objections, negotiation, closing.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+I use this whenever I present my own work: lead with the problem, show the outcome, then talk about price and process.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

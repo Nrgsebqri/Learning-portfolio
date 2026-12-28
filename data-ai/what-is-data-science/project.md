@@ -1,21 +1,30 @@
-# What data scientists actually do
+# What I Learned: What is Data Science?
 
-Review deliverable for **What is Data Science?** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-roles, skills, data science process
+## What the course taught me
 
-## Exercise
-Map five business questions to data tasks and required skills.
+In this course I learned what data science actually is: a cycle of asking questions, collecting and cleaning data, analyzing, modeling and communicating — and how data scientists, analysts and engineers divide that work.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: roles, skills, data science process.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+This course started my whole path; everything since has been going deeper into that cycle.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

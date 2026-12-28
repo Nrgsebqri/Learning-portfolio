@@ -1,21 +1,30 @@
-# Quantity surveying spreadsheet logic in Python
+# What I Learned: Application of MS Excel in Quantity Surveying
 
-Review deliverable for **Application of MS Excel in Quantity Surveying** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-measurement, rates, BOQ calculations
+## What the course taught me
 
-## Exercise
-Measure one wall: area, openings, bricks, mortar, cost table.
+In this course I learned quantity surveying with Excel: measuring areas and volumes from drawings, deducting openings, applying rates, and building cost estimates that can be audited line by line.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: measurement, rates, BOQ calculations.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+Careful measurement before pricing is a habit that transfers to estimating any project, including software.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

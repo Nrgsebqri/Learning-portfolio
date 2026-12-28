@@ -1,21 +1,30 @@
-# English grammar review exercises
+# What I Learned: Learn English: Beginning Grammar Specialization
 
-Review deliverable for **Learn English: Beginning Grammar Specialization** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-word forms, tenses, questions
+## What the course taught me
 
-## Exercise
-Write 20 sentences using the target forms; correct 10 common mistakes.
+In this course I learned English sentence structure and punctuation as a system: subjects, verbs, clauses, and how commas and periods change meaning. Small marks, big differences in clarity.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: word forms, tenses, questions.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+It made my English writing cleaner and my reading faster, which matters for documentation and communication.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

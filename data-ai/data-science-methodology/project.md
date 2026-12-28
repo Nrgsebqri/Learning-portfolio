@@ -1,21 +1,30 @@
-# CRISP-DM style project plan
+# What I Learned: Data Science Methodology
 
-Review deliverable for **Data Science Methodology** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-business understanding, analytic approach, deployment
+## What the course taught me
 
-## Exercise
-Write a CRISP-DM plan for one real problem with deliverables per stage.
+In this course I learned data science methodology: framing the business problem first, then data understanding, preparation, modeling, evaluation and deployment — the CRISP-DM loop, with feedback at every stage.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: business understanding, analytic approach, deployment.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+Starting from the decision, not the dataset, is the habit that separates useful analysis from busywork.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->

@@ -1,21 +1,30 @@
-# Word forms practice
+# What I Learned: Word Forms and Simple Present Tense
 
-Review deliverable for **Word Forms and Simple Present Tense** — written exercise, no code needed:
-this subject is not a programming topic, so the proof of learning is a
-document, worksheet, or plan.
+*By Narges Sadat Bagheri — a short article about this certificate and
+what stayed with me from it.*
 
-## Key concepts to re-learn
-parts of speech, simple present
+## What the course taught me
 
-## Exercise
-Build word-family tables for 15 words and write simple-present sentences.
+In this course I learned word forms and the simple present tense: how nouns, verbs, adjectives and adverbs are built from the same root, and how English expresses habits and facts.
 
-## My work
-<!-- Fill this in as you re-study. Date each entry. -->
+Key concepts: parts of speech, simple present.
 
-- [ ] Re-read course notes / slides
-- [ ] Complete the exercise above
-- [ ] Write a 5-line summary in my own words
-- [ ] Note what I still do not understand
+## How I use it
 
-## Summary (fill in)
+Word families multiplied my vocabulary faster than memorizing single words.
+
+## Review note
+
+I completed this certificate and later paired it with this article as
+part of my learning portfolio. Where my memory of the details has
+faded, I re-study the concepts above and update this page with dated
+notes, so the certificate stays connected to real, current
+understanding rather than being only a line on a résumé.
+
+- [ ] Re-read course notes
+- [ ] Add dated review notes below
+- [ ] Connect to a current project
+
+## My review notes
+
+<!-- Dated entries go here. -->
