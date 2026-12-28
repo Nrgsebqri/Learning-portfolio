@@ -12,7 +12,7 @@ skill is usable again, not just a certificate on a wall.
 
 **Concepts to re-learn:** Nash equilibrium, dominant strategies, repeated games
 
-**Run:** `python3 project.py`
+**Deliverable:** Run: `python3 project.py`
 
 ## My notes
 

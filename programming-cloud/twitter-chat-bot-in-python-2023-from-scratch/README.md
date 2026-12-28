@@ -12,7 +12,7 @@ skill is usable again, not just a certificate on a wall.
 
 **Concepts to re-learn:** APIs, automation, message handling
 
-**Run:** `python3 project.py`
+**Deliverable:** Run: `python3 project.py`
 
 ## My notes
 

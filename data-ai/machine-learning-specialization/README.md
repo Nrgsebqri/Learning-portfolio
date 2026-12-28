@@ -12,7 +12,7 @@ skill is usable again, not just a certificate on a wall.
 
 **Concepts to re-learn:** supervised/unsupervised learning, neural nets, recommender systems, reinforcement learning
 
-**Run:** `python3 project.py`
+**Deliverable:** Run: `python3 project.py`
 
 ## My notes
 

@@ -12,7 +12,7 @@ skill is usable again, not just a certificate on a wall.
 
 **Concepts to re-learn:** sorting, filtering, pivot thinking, formulas
 
-**Run:** `python3 project.py`
+**Deliverable:** Run: `python3 project.py`
 
 ## My notes
 

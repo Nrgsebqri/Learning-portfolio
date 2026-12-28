@@ -12,7 +12,7 @@ skill is usable again, not just a certificate on a wall.
 
 **Concepts to re-learn:** basic vocabulary and sentences
 
-**Run:** `python3 project.py`
+**Deliverable:** Open `project.md` and complete the written exercise.
 
 ## My notes
 

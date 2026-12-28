@@ -12,7 +12,7 @@ skill is usable again, not just a certificate on a wall.
 
 **Concepts to re-learn:** AWS S3, Amazon Transcribe, JSON output
 
-**Run:** `python3 project.py`
+**Deliverable:** Open `project.md` and complete the written exercise.
 
 ## My notes
 
