@@ -1,10 +1,8 @@
-"""Double-entry bookkeeping: every transaction balances."""
-accounts = {}
-def post(entries):
-    assert sum(d for _,d,_ in entries) == sum(c for _,_,c in entries), "must balance"
-    for name, debit, credit in entries:
-        accounts[name] = accounts.get(name,0) + debit - credit
-post([("Cash",1000,0),("Capital",0,1000)])
-post([("Equipment",400,0),("Cash",0,400)])
-post([("Cash",250,0),("Revenue",0,250)])
-for k,v in accounts.items(): print(k,v)
+"""Deal-closing pipeline tracker: stages, probabilities, weighted forecast."""
+deals = [("Ava Co", 4000, "discovery"), ("Ben Ltd", 9000, "proposal"),
+         ("Cid Group", 2500, "negotiation"), ("Dana Inc", 12000, "closed")]
+prob = {"discovery":0.2, "proposal":0.5, "negotiation":0.8, "closed":1.0}
+for name, value, stage in deals:
+    print(f"{name:10s} {stage:12s} value {value:6d}  weighted {value*prob[stage]:8.0f}")
+print("weighted pipeline:", sum(v*prob[st] for _,v,st in deals))
+print("next actions: discovery=book demo, proposal=follow up in 2 days, negotiation=send contract")

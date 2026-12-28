@@ -1,8 +1,6 @@
-"""Python fundamentals: loops, functions, files, dictionaries."""
-def word_count(text):
-    counts = {}
-    for w in text.lower().split():
-        counts[w] = counts.get(w,0)+1
-    return counts
-print(word_count("data data science python data"))
-print([n*n for n in range(1,11) if n%2==0])
+"""Online lesson plan template with timing."""
+lesson=[("Warm-up",5,"quick question in chat"),("Teach",15,"one concept, two examples"),
+        ("Practice",15,"students solve in pairs"),("Check",5,"poll + feedback"),("Wrap-up",5,"summary and homework")]
+total=0
+for part,minutes,activity in lesson: total+=minutes; print(f"{part:9s} {minutes:2d} min  {activity}")
+print("total",total,"minutes")

@@ -1,9 +1,7 @@
-"""Exploratory data analysis with pandas on synthetic sales data."""
-import numpy as np, pandas as pd
-rng = np.random.default_rng(7)
-df = pd.DataFrame({"city": rng.choice(["Tehran","Shiraz","Isfahan"], 500),
-                   "amount": rng.gamma(2, 60, 500).round(2),
-                   "returns": rng.choice([0,1], 500, p=[0.92,0.08])})
-print(df.groupby("city").agg(orders=("amount","size"), revenue=("amount","sum"),
-                              avg=("amount","mean"), return_rate=("returns","mean")).round(2))
-print("correlation amount vs returns:", round(df["amount"].corr(df["returns"]),3))
+"""Retrieve-process-visualize pipeline on embedded JSON records."""
+import json, collections
+raw = '[{"city":"Tehran","temp":31},{"city":"Shiraz","temp":35},{"city":"Tehran","temp":29},{"city":"Shiraz","temp":33}]'
+rows=json.loads(raw); by=collections.defaultdict(list)
+for r in rows: by[r["city"]].append(r["temp"])
+for city, temps in by.items():
+    bar="#"*int(sum(temps)/len(temps)); print(f"{city:8s} avg {sum(temps)/len(temps):.1f} {bar}")

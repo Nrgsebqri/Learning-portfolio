@@ -1,10 +1,6 @@
-"""Double-entry bookkeeping: every transaction balances."""
-accounts = {}
-def post(entries):
-    assert sum(d for _,d,_ in entries) == sum(c for _,_,c in entries), "must balance"
-    for name, debit, credit in entries:
-        accounts[name] = accounts.get(name,0) + debit - credit
-post([("Cash",1000,0),("Capital",0,1000)])
-post([("Equipment",400,0),("Cash",0,400)])
-post([("Cash",250,0),("Revenue",0,250)])
-for k,v in accounts.items(): print(k,v)
+"""Reputation audit: average rating, review themes, response checklist."""
+reviews = [(5,"fast support"),(4,"good quality"),(2,"slow delivery"),(5,"great support"),(3,"average price")]
+avg = sum(r for r,_ in reviews)/len(reviews)
+print(f"reviews {len(reviews)}  average {avg:.2f}  negative share {sum(r<=2 for r,_ in reviews)/len(reviews):.0%}")
+for r, text in reviews:
+    if r <= 3: print("respond to:", r, text, "-> apologize, fix, follow up publicly")

@@ -1,7 +1,4 @@
-"""Solar panel sizing calculator (educational estimate)."""
-def size_system(daily_kwh, sun_hours=5.0, panel_w=400, losses=0.8):
-    needed_kw = daily_kwh/(sun_hours*losses)
-    panels = -(-needed_kw*1000//panel_w)
-    return needed_kw, int(panels)
-for use in [5,10,20]:
-    kw,n = size_system(use); print(f"{use} kWh/day -> {kw:.2f} kW, about {n} x 400W panels")
+"""2D drafting geometry: rectangle with dimensions, area, perimeter."""
+w,h=8.5,4.2
+print(f"room {w} x {h} m  area {w*h:.2f} m2  perimeter {2*(w+h):.2f} m")
+print("layers: walls, doors, windows, dimensions, text; plot scale 1:100")

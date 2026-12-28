@@ -1,8 +1,4 @@
-"""Python fundamentals: loops, functions, files, dictionaries."""
-def word_count(text):
-    counts = {}
-    for w in text.lower().split():
-        counts[w] = counts.get(w,0)+1
-    return counts
-print(word_count("data data science python data"))
-print([n*n for n in range(1,11) if n%2==0])
+"""Word forms: noun, verb, adjective, adverb families."""
+families={"happy":["happiness","happily"],"quick":["quickness","quickly"],"care":["careful","carefully"]}
+for base,forms in families.items(): print(base,"->",", ".join(forms))
+print("Simple present: I work / she works; habits and facts.")

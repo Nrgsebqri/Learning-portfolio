@@ -1,3 +1,4 @@
+# Flagship review: run the three specialization projects in their folders.
 """Logistic regression from scratch: gradient descent on synthetic data."""
 import numpy as np
 rng = np.random.default_rng(42)

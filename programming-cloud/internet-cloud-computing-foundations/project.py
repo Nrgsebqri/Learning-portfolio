@@ -1,8 +1,6 @@
-"""Python fundamentals: loops, functions, files, dictionaries."""
-def word_count(text):
-    counts = {}
-    for w in text.lower().split():
-        counts[w] = counts.get(w,0)+1
-    return counts
-print(word_count("data data science python data"))
-print([n*n for n in range(1,11) if n%2==0])
+"""How a web request travels: DNS, TCP, TLS, HTTP."""
+steps=["1. DNS: example.com -> IP address","2. TCP: three-way handshake",
+       "3. TLS: certificates and encryption","4. HTTP: GET / returns HTML",
+       "5. Browser renders; cloud scales servers behind a load balancer"]
+[print(x) for x in steps]
+print("IaaS=rent machines, PaaS=rent platform, SaaS=rent finished software")

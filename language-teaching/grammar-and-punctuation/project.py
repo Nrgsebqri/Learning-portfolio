@@ -1,8 +1,4 @@
-"""Python fundamentals: loops, functions, files, dictionaries."""
-def word_count(text):
-    counts = {}
-    for w in text.lower().split():
-        counts[w] = counts.get(w,0)+1
-    return counts
-print(word_count("data data science python data"))
-print([n*n for n in range(1,11) if n%2==0])
+"""Punctuation practice: fix the sentences."""
+fixes=[("lets eat grandma","Let's eat, Grandma."),("i live in tehran iran","I live in Tehran, Iran."),
+       ("where are you going","Where are you going?")]
+for wrong,right in fixes: print(wrong,"=>",right)

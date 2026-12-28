@@ -1,9 +1,6 @@
-"""Exploratory data analysis with pandas on synthetic sales data."""
-import numpy as np, pandas as pd
-rng = np.random.default_rng(7)
-df = pd.DataFrame({"city": rng.choice(["Tehran","Shiraz","Isfahan"], 500),
-                   "amount": rng.gamma(2, 60, 500).round(2),
-                   "returns": rng.choice([0,1], 500, p=[0.92,0.08])})
-print(df.groupby("city").agg(orders=("amount","size"), revenue=("amount","sum"),
-                              avg=("amount","mean"), return_rate=("returns","mean")).round(2))
-print("correlation amount vs returns:", round(df["amount"].corr(df["returns"]),3))
+"""Capstone-style mini report: question, data, finding, recommendation."""
+import numpy as np
+rng=np.random.default_rng(5); before=rng.normal(100,15,60); after=rng.normal(112,15,60)
+print("Question: did the change improve daily signups?")
+print(f"before mean {before.mean():.1f}  after mean {after.mean():.1f}  lift {(after.mean()/before.mean()-1):.1%}")
+print("Recommendation: keep the change; monitor for two more weeks before scaling spend.")

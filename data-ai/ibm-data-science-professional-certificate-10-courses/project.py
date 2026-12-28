@@ -1,3 +1,4 @@
+# Flagship review: end-to-end pipeline, analysis stage shown here.
 """Exploratory data analysis with pandas on synthetic sales data."""
 import numpy as np, pandas as pd
 rng = np.random.default_rng(7)
